@@ -147,3 +147,21 @@ Este projeto foi desenvolvido como atividade prática do curso **Dados com Pytho
 **Orientação:** Dra. Isadora Garcia Ferrão.
 
 O projeto faz parte da minha jornada de aprendizado e construção de portfólio na área de tecnologia e dados.
+
+---
+
+## 📊 Visualização dos resultados
+
+O projeto também apresenta visualizações gráficas para facilitar a interpretação dos dados e a análise do desempenho dos modelos de Machine Learning.
+
+Entre os resultados apresentados no notebook estão:
+
+- Distribuição das transações legítimas e fraudulentas.
+- Comparação das estratégias de balanceamento.
+- Avaliação do desempenho dos modelos.
+- Matrizes de confusão.
+- Métricas de classificação e análise dos resultados.
+
+Para visualizar todos os gráficos, dashboards e experimentos, acesse o notebook completo:
+
+[📓 Acessar notebook — Detecção de Fraudes](.)
