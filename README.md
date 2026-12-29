@@ -164,4 +164,4 @@ Entre os resultados apresentados no notebook estão:
 
 Para visualizar todos os gráficos, dashboards e experimentos, acesse o notebook completo:
 
-[📓 Acessar notebook — Detecção de Fraudes](.)
+[📓 Acessar notebook — Detecção de Fraudes](/DeteccaodeFraudes%20(2).ipynb)
